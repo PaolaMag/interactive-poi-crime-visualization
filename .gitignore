@@ -1,0 +1,99 @@
+# =========================
+# Python / FastAPI backend
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# =========================
+# Node / React frontend
+# =========================
+node_modules/
+frontend/node_modules/
+
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+.vite/
+frontend/.vite/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# OS / editor files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Data files
+# =========================
+*.csv
+*.geojson
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Keep examples if you create them
+!sample_data/
+!sample_data/*.csv
+!sample_data/*.geojson
+
+# =========================
+# Trained models / heavy files
+# =========================
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.pickle
+modelos_v2/
+modelos_exportados/
+backend/modelos_v2/
+backend/modelos_exportados/
+
+# =========================
+# Figures / generated outputs
+# =========================
+figuras_tesis/
+outputs/
+results/
+*.geojson
+backend/*.geojson
+backend/sf_crimes_full_clean_2018_2025.geojson
